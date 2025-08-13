@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>PERSONAL DETAILS INFO</title>
+    </head>
+    <body>
+               <h2>MY DETAILS</h2>
+               <form>
+    <label>NAME</label><br>
+    <input type="text" id="NAME"><br>
+    <label>CONTACT</label><br>
+    <input type="password" id="CONTACT"><br>
+    <label>email id</label><br>
+    <input type="text" id="email"><br>
+    <label>FAVOURITE PLACE</label><br>
+    <input type="checkbox" id="city" value="Jalandhar">Jalandhar<br>
+    <input type="checkbox" id="city" value="Hyderabad">Hyderabad<br>
+    <input type="submit">
+    </form>
+    </body>
+    </html>
